@@ -1,0 +1,16 @@
+# Private context. These files name universities, deadlines and review notes, so they never go public.
+CLAUDE.md
+HANDOFF.md
+*.docx
+.claude/
+
+# Local-only tooling and rules (reference private paths and sensitive patterns)
+tools/
+scripts/private-rules.json
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+~$*

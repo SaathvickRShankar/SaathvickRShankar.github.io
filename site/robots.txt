@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saathvickrshankar.github.io/sitemap.xml
