@@ -306,6 +306,15 @@ h1 {
   cursor: pointer;
 }
 .tag:hover { background: var(--accent); color: var(--paper); }
+.tag-solid { background: var(--accent); color: var(--paper); }
+.tag-solid:hover { background: var(--ink); border-color: var(--ink); }
+
+.demo-note {
+  margin: -0.75rem 0 1.25rem;
+  max-width: var(--measure);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
 
 .pending {
   font-size: 0.85rem;
