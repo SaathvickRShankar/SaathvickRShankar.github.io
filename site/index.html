@@ -363,11 +363,52 @@
     </div>
   </article>
 
+  <article class="study" id="apex" aria-labelledby="apex-h">
+    <h3 id="apex-h">APEX, a small-cap stock screener</h3>
+    <p class="meta">Python, FinBERT, Gemini API, LangChain, MongoDB. 2026.</p>
+    <div class="prose">
+      <p>A weekly pipeline that pulls five years of financial statements for 250 NSE small-cap stocks, computes 24 fundamental metrics for each and ranks them into a shortlist. A market regime check built on India VIX, Nifty momentum and global indicators adjusts the score a stock needs, so the screen holds back when risk is high. FinBERT runs locally to score each stock’s news, with a two-pass triage that keeps LLM API costs down.</p>
+    </div>
+  </article>
+
+  <article class="study" id="tradesense" aria-labelledby="tradesense-h">
+    <h3 id="tradesense-h">TradeSense, a multi-agent trading system</h3>
+    <p class="meta">Python, Deriv WebSocket API, LangGraph, Claude, PostgreSQL, Redis. 2026.</p>
+    <div class="prose">
+      <p>Agents for market data, strategy, risk and execution work together on Deriv’s public API, on a demo account, trading synthetic indices and forex. Hard rules on position size, daily loss and drawdown can veto any trade the LLM proposes, and every decision is logged to PostgreSQL with its reasoning. Redis caches ticks and holds idempotency keys, so a restart never places the same contract twice. I also built a backtest and paper-trading harness that replays historical ticks and tracks hit rate, Sharpe ratio and maximum drawdown across prompt and model changes.</p>
+    </div>
+  </article>
+
+  <article class="study" id="trading-ops" aria-labelledby="trading-ops-h">
+    <h3 id="trading-ops-h">Trading Ops Copilot, a fraud review system</h3>
+    <p class="meta">Python, FastAPI, PostgreSQL, Ollama (Llama 3), Next.js, Docker. 2026.</p>
+    <div class="prose">
+      <p>It ingests trading events, runs rule-based detectors for multi-accounting and bonus abuse, and groups the alerts into cases an analyst can review. For each case, a RAG step retrieves the relevant internal policy documents and cites them when it suggests an action. Analysts work in a dashboard that logs every decision, and the whole stack runs in Docker Compose.</p>
+    </div>
+  </article>
+
+  <article class="study" id="sentinel" aria-labelledby="sentinel-h">
+    <h3 id="sentinel-h">Sentinel, a support agent that knows when to escalate</h3>
+    <p class="meta">Python, FastAPI, Claude API, pgvector. 2026.</p>
+    <div class="prose">
+      <p>A support agent for a trading platform’s help topics, such as accounts, deposits and withdrawals, contract types and KYC. It answers with RAG over policy documents and cites the source of each answer. A confidence and intent classifier lets it resolve routine questions and sends regulated topics (complaints, fraud and disputes) to a human queue. I measured it on an evaluation set for resolution rate, hallucination rate and escalation precision.</p>
+    </div>
+  </article>
+
   <article class="study" id="matching-engine" aria-labelledby="engine-h">
     <h3 id="engine-h">Low-latency order matching engine</h3>
     <p class="meta">C++17. Apr 2026 to Jun 2026.</p>
     <div class="prose">
       <p>A price-time priority order book with an allocation-free hot path and a lock-free ring buffer, designed for sub-microsecond matching.</p>
+    </div>
+  </article>
+
+  <article class="study" id="harmonica" aria-labelledby="harmonica-h">
+    <h3 id="harmonica-h">Harmonica, music from mood</h3>
+    <p class="meta">Python, PyTorch, Hugging Face Transformers, LangGraph, MusicGen. 2025.</p>
+    <p class="links"><a class="tag" href="https://github.com/SaathvickRShankar/Harmonica_MusicGen">Code</a></p>
+    <div class="prose">
+      <p>I fine-tuned wav2vec2 to recognise emotion in speech on the RAVDESS dataset, once in full and once with LoRA. Separately, I built a chat app in which a LangGraph agent reads the mood of a typed or spoken message and MusicGen composes a short clip to match it.</p>
     </div>
   </article>
 </section>
